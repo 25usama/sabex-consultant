@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "kicker": "Study in the UK",
+    "title": "Why study in the UK? World-class learning, global careers.",
+    "lead": "A UK education opens doors everywhere — globally recognised degrees, practical and research-led teaching, strong employer links and flexible short courses to upskill quickly.",
+    "stat": {"value": "1 in 4", "text": "world leaders studied in the UK"},
+    "description": "Whether you’re aiming for industry impact, academic research or professional upskilling — the UK’s universities offer focused pathways and intensive master’s degree options to accelerate careers.",
+    "search": {
+      "placeholder": "Course or keyword (e.g., ‘MBA’, ‘AI’)",
+      "levels": ["Any level", "Undergraduate", "Postgraduate", "Short course"],
+      "button": "Search"
+    },
+    "image": "../../assets/images/services/study-uk.jpeg",
+    "highlights": [
+      {"title": "Graduate Route", "desc": "Work in the UK after graduation", "bg": "linear-gradient(90deg,var(--accent),var(--accent-2))", "color": "white"},
+      {"title": "Short courses", "desc": "1–6 months certificates for fast-skilling", "bg": "#fff", "color": "var(--muted)"}
+    ]
+  },
+  "benefits": {
+    "title": "What a UK education gives you",
+    "subtitle": "Practical reasons students choose the UK — clear outcomes and strong employer links.",
+    "items": [
+      {"icon": "research", "fa": "fa-flask", "title": "Access to world-leading research", "desc": "Join labs and research groups working on climate, AI, biomedicine and more — many courses include research placements."},
+      {"icon": "career", "fa": "fa-briefcase", "title": "Career-focused teaching", "desc": "Industry placements, careers services and short professional courses that employers value."},
+      {"icon": "global", "fa": "fa-globe", "title": "Global recognition", "desc": "UK degrees are recognised worldwide — helpful if you plan an international career or further study abroad."},
+      {"icon": "community", "fa": "fa-users", "title": "Diverse, supportive communities", "desc": "Universities provide international student support, mentoring and multicultural campus life."}
+    ]
+  },
+  "subjects": {
+    "title": "Popular subjects",
+    "subtitle": "High-demand fields with strong job prospects and research opportunities.",
+    "items": [
+      {"image": "../../assets/images/business.jpeg", "alt": "Business and Management", "title": "Business & Management", "desc": "MBAs, Management MScs and short leadership courses"},
+      {"image": "../../assets/images/computer.jpeg", "alt": "Computer Science", "title": "Computer Science & AI", "desc": "Strong industry links and research groups in AI, ML and data science"},
+      {"image": "../../assets/images/engineer.jpeg", "alt": "Engineering", "title": "Engineering", "desc": "Accredited programmes with hands-on labs and placements"},
+      {"image": "../../assets/images/health.jpeg", "alt": "Health and Medicine", "title": "Health & Medicine", "desc": "Clinical partnerships, research and healthcare pathway options"}
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "hero": {
+    "kicker": "Study in Canada",
+    "title": "Why Study in Canada? Quality Education, Multicultural Life, and Global Careers",
+    "lead": "Canada is known for its world-class universities, welcoming campuses, affordable living, and post-graduation work opportunities.",
+    "stat": {
+      "value": "1 in 10",
+      "text": "international students choose Canada for higher education"
+    },
+    "description": "Canadian institutions offer research-driven programs, practical experience, and pathways to permanent residency for international students.",
+    "image": "../../assets/images/slides/extra-img.jpeg",
+    "highlights": [
+      {
+        "title": "Research & Innovation",
+        "desc": "Access top research institutes in AI, healthcare, and environmental studies.",
+        "bg": "#e3f2fd",
+        "color": "#0d47a1"
+      },
+      {
+        "title": "Multicultural & Safe Environment",
+        "desc": "Inclusive society with support for international students and cultural diversity.",
+        "bg": "#fff3e0",
+        "color": "#ef6c00"
+      },
+      {
+        "title": "Work & Career Opportunities",
+        "desc": "Part-time work during studies, co-op programs, and post-graduate work visas.",
+        "bg": "#e8f5e9",
+        "color": "#2e7d32"
+      }
+    ],
+    "search": {
+      "placeholder": "Course or keyword (e.g., 'MBA', 'Engineering', 'Data Science')",
+      "levels": ["Any level", "Undergraduate", "Masters", "PhD", "Diplomas & Short Courses"],
+      "button": "Search"
+    }
+  },
+  "benefits": {
+    "title": "Why Choose Canadian Education",
+    "subtitle": "Key reasons international students choose Canada.",
+    "items": [
+      {"fa":"fa-flask","title":"World-Class Research","desc":"Engage with cutting-edge research in AI, medicine, and environmental sciences.","icon":"research"},
+      {"fa":"fa-briefcase","title":"Career-Focused Learning","desc":"Co-op programs, internships, and applied research provide hands-on experience.","icon":"career"},
+      {"fa":"fa-globe","title":"Global Recognition","desc":"Degrees from Canadian universities are recognized worldwide.","icon":"global"},
+      {"fa":"fa-users","title":"Diverse Campus Life","desc":"Cultural clubs, mentorship programs, and international student networks.","icon":"diverse"},
+      {"fa":"fa-cogs","title":"Practical Experience","desc":"Work-integrated learning, internships, and research opportunities.","icon":"practical"}
+    ]
+  },
+  "subjects": {
+    "title": "Popular Fields of Study in Canada",
+    "subtitle": "High-demand programs for global career prospects.",
+    "items": [
+      {"title":"Business & Management","desc":"MBA, leadership, and entrepreneurship programs with strong global networks.","image":"../../assets/images/business.jpeg","alt":"Business students"},
+      {"title":"Computer Science & AI","desc":"Collaborate with AI labs, tech startups, and research centers.","image":"../../assets/images/computer.jpeg","alt":"IT students"},
+      {"title":"Health & Life Sciences","desc":"Clinical research, public health, nursing, and biotechnology opportunities.","image":"../../assets/images/health.jpeg","alt":"Health Science students"},
+      {"title":"Engineering & Technology","desc":"Hands-on projects and internships in Canada’s tech and manufacturing sectors.","image":"../../assets/images/engineer.jpeg","alt":"Engineering students"},
+      {"title":"Arts & Humanities","desc":"Creative arts, humanities, and social sciences programs with global perspectives.","image":"../../assets/images/services/motivational-session.jpeg","alt":"Arts students"}
+    ]
+  },
+  "media": {
+    "title": "Student Stories & Official Canadian Resources",
+    "subtitle": "Reliable guidance and videos from Canadian institutions and government portals.",
+    "video":"https://www.youtube.com/embed/exampleCanadaStudyVideo",
+    "resources":[
+      {"title":"Canadian Student Visa — Official Guidance","link":"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada.html"},
+      {"title":"Study in Canada — Official Portal","link":"https://www.educanada.ca/"},
+      {"title":"Scholarships & Funding","link":"https://www.educanada.ca/scholarships"}
+    ],
+    "checklist":[
+      {"text":"Check eligibility and English/French proficiency (IELTS, TOEFL, TEF)"},
+      {"text":"Prepare transcripts, CV, references, and personal statement"},
+      {"text":"Apply via university portals or centralized application services"},
+      {"text":"Confirm offer and pay tuition deposit"},
+      {"text":"Arrange finances, accommodation, insurance, and health coverage"}
+    ]
+  },
+  "apply": {
+    "title":"How to Apply — Step-by-Step",
+    "subtitle":"From course selection to arrival in Canada.",
+    "steps":[
+      {"title":"Shortlist","desc":"Research universities, programs, scholarships, and co-op opportunities."},
+      {"title":"Prepare","desc":"Gather transcripts, CV, references, personal statement, and English/French test scores."},
+      {"title":"Apply","desc":"Submit applications via university portals or centralized services."},
+      {"title":"Offer & Deposit","desc":"Accept offers and pay tuition deposit to secure admission."},
+      {"title":"Visa","desc":"Apply for Student Visa and arrange study permit."},
+      {"title":"Arrive","desc":"Attend orientation, join student support programs, and settle in campus life."}
+    ]
+  },
+      "testimonials": [
+    {"name": "Emily", "course": "MSc Data Analytics — University of Melbourne", "text": "Research and industry placements helped me build a strong career.", "img": "../../assets/images/why-aus/testi-emily.jpg"},
+    {"name": "Liam", "course": "MBA — University of Sydney", "text": "Networking with peers and faculty opened global opportunities.", "img": "../../assets/images/why-aus/testi-liam.jpg"},
+    {"name": "Sofia", "course": "BEng Civil Engineering — UNSW", "text": "Hands-on projects and internships shaped my professional skills.", "img": "../../assets/images/why-aus/testi-sofia.jpg"},
+    {"name": "Arjun", "course": "PhD Biotechnology — Monash University", "text": "Cutting-edge labs and mentorship prepared me for global research roles.", "img": "../../assets/images/why-aus/testi-arjun.jpg"}
+  ],
+  "graduate_route": {
+    "subtitle":"Post-Graduation Work Opportunities",
+    "info":["Post-Graduation Work Permit (PGWP) allows 1–3 years of work depending on program.","No job offer required to start.","Gain practical experience in Canada’s job market."],
+    "aside":{"title":"Career Opportunities in Canada","text":"Top sectors: IT, healthcare, engineering, finance, research, and environmental sciences.","link":"https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/permit/after-graduation.html"}
+  },
+  "scholarships":[
+    {"title":"Vanier Canada Graduate Scholarships","text":"Fully-funded scholarships for doctoral studies.","link":"https://vanier.gc.ca/"},
+    {"title":"Canadian Commonwealth Scholarships","text":"Funding for students from Commonwealth countries.","link":"https://www.educanada.ca/"},
+    {"title":"University-Specific Awards","text":"Merit-based and departmental scholarships from Canadian universities.","link":"#"}
+  ],
+  "eight_things": [
+    {"icon": "📘", "text": "Most master’s programs last 1–2 years with fast career entry."},
+    {"icon": "🎓", "text": "Professional accreditation and globally recognized certifications are widely available."},
+    {"icon": "🏡", "text": "On-campus accommodation is available for first-year international students."},
+    {"icon": "💼", "text": "Work part-time up to 40 hours per fortnight during study; full-time in vacations."},
+    {"icon": "🧭", "text": "Dedicated international student advisors assist with visa, academics, and welfare."},
+    {"icon": "⏳", "text": "Short-term programs, summer schools, and certificates are offered for professionals."},
+    {"icon": "💡", "text": "Scholarships and grants vary by university; check official websites regularly."},
+    {"icon": "🗣️", "text": "Pre-sessional English programs help meet language requirements."}
+  ],
+
+  "faq": [
+    {"q": "How long can I work after graduation?", "a": "Post-Study Work visa allows 2–4 years depending on your degree."},
+    {"q": "Do I need IELTS or TOEFL?", "a": "Yes, most Canadian universities require them; PTE is also accepted."},
+    {"q": "When should I apply for scholarships?", "a": "Check deadlines 9–12 months before intake."},
+    {"q": "Can I work part-time while studying?", "a": "Yes, up to 40 hours per fortnight during study periods."},
+    {"q": "Is on-campus accommodation guaranteed?", "a": "Most universities provide housing for first-year students."},
+    {"q": "How early should I apply?", "a": "Ideally 6–12 months before course start."},
+    {"q": "Are tuition fees paid before visa?", "a": "Deposit is usually required to issue Confirmation of Enrolment (CoE)."},
+    {"q": "Can I take a gap year?", "a": "Yes, usually with valid reasons or work experience."}
+  ],
+
+  "newsletter": [
+    {
+      "title": "Stay Updated on Canadian Education",
+      "description": "Subscribe for monthly updates on admissions, scholarships, visas, and study tips.",
+      "form": {
+        "email_placeholder": "you@email.com",
+        "button_text": "Subscribe",
+        "privacy_text": "We respect your privacy. Your email will only be used for newsletter updates."
+      },
+      "style": {
+        "section": "margin-top:50px; padding:40px 20px; background: linear-gradient(135deg, #e0f7fa, #ffffff); border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.08); max-width:700px; margin-left:auto; margin-right:auto;",
+        "title": "font-size:28px; font-weight:700; color:#00796b; margin-bottom:12px; text-align:center;",
+        "description": "font-size:16px; color:#4b5563; text-align:center; margin-bottom:24px;",
+        "input": "flex:1 1 250px; padding:12px 16px; border-radius:12px; border:1px solid #cbd5e1; font-size:16px; outline:none; transition: all 0.3s ease;",
+        "button": "padding:12px 24px; background:#00796b; color:#fff; font-weight:600; font-size:16px; border:none; border-radius:12px; cursor:pointer; transition: background 0.3s ease, transform 0.2s ease;",
+        "privacy": "font-size:13px; color:#6b7280; text-align:center; margin-top:16px;"
+      }
+    }
+  ]
+}

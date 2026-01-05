@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "kicker": "Study in Europe",
+    "title": "Why Study in Europe? Diverse Programs, Global Opportunities, and Cultural Experience",
+    "lead": "Europe offers world-class universities, diverse cultures, affordable tuition, and pathways to global careers.",
+    "stat": {"value":"1 in 6","text":"international students choose Europe for higher education"},
+    "description":"With renowned institutions, research opportunities, and multicultural campuses, Europe provides a globally recognized education.",
+    "image":"../../assets/images/services/study-uk.jpeg",
+    "highlights":[
+      {"title":"Top-Ranked Universities","desc":"Study in globally ranked institutions across UK, Germany, Netherlands, France, and more.","bg":"#f3e5f5","color":"#6a1b9a"},
+      {"title":"Cultural & Travel Experience","desc":"Experience rich history, languages, and diverse cultures.","bg":"#e3f2fd","color":"#0d47a1"},
+      {"title":"Work & Internships","desc":"Access part-time jobs, internships, and post-study work opportunities.","bg":"#e8f5e9","color":"#2e7d32"}
+    ],
+    "search":{"placeholder":"Course or keyword (e.g., 'Engineering', 'MBA')","levels":["Any level","Undergraduate","Masters","PhD","Short Courses"],"button":"Search"}
+  },
+  "benefits":{
+    "title":"Why Choose European Education",
+    "subtitle":"Practical and professional reasons international students select Europe.",
+    "items":[
+      {"fa":"fa-flask","title":"High-Quality Research","desc":"Participate in pioneering research across STEM, business, and arts.","icon":"research"},
+      {"fa":"fa-briefcase","title":"Career-Focused Programs","desc":"Internships, Erasmus exchanges, and industry partnerships.","icon":"career"},
+      {"fa":"fa-globe","title":"Global Recognition","desc":"European degrees are highly regarded worldwide.","icon":"global"},
+      {"fa":"fa-users","title":"Multicultural Campuses","desc":"Experience diversity with strong international student networks.","icon":"diverse"},
+      {"fa":"fa-cogs","title":"Practical Experience","desc":"Work-integrated learning, co-ops, and research projects.","icon":"practical"}
+    ]
+  },
+  "subjects":{
+    "title":"Popular Fields of Study in Europe",
+    "subtitle":"Programs with strong career prospects.",
+    "items":[
+      {"title":"IT & Computer Science","desc":"Work with European tech hubs and research centers.","image":"../../assets/images/computer.jpeg","alt":"IT students"},
+      {"title":"Health & Life Sciences","desc":"Clinical research, biotechnology, public health, and medicine programs.","image":"../../assets/images/health.jpeg","alt":"Health Science students"},
+      {"title":"Engineering & Technology","desc":"Hands-on labs, research, and industrial collaborations.","image":"../../assets/images/engineer.jpeg","alt":"Engineering students"},
+      {"title":"Business & Management","desc":"MBA, leadership, and entrepreneurship programs with international exposure.","image":"../../assets/images/business.jpeg","alt":"Business students"},
+      {"title":"Arts & Humanities","desc":"Cultural studies, creative arts, international relations, and languages.","image":"../../assets/images/services/motivational-session.jpg","alt":"Arts students"}
+    ]
+  },
+  "media":{
+    "title":"Student Stories & Official European Resources",
+    "subtitle":"Videos and guidance from universities and government portals.",
+    "video":"https://www.youtube.com/embed/exampleEuropeStudyVideo",
+    "resources":[
+      {"title":"Study in Europe — EU Portal","link":"https://ec.europa.eu/education/study-in-europe"},
+      {"title":"Scholarships & Funding","link":"https://www.eacea.ec.europa.eu/scholarships_en"},
+      {"title":"Visa & Immigration Guidance","link":"https://europa.eu/youreurope/citizens/studying/index_en.htm"}
+    ],
+    "checklist":[
+      {"text":"Check eligibility and English/French/German/other language proficiency"},
+      {"text":"Prepare academic transcripts, CV, references, and personal statement"},
+      {"text":"Apply via university portals or centralized application services"},
+      {"text":"Confirm offer and pay tuition deposit"},
+      {"text":"Arrange finances, accommodation, insurance, and health coverage"}
+    ]
+  },
+  "apply":{
+    "title":"How to Apply — Step-by-Step",
+    "subtitle":"From course selection to arrival in Europe.",
+    "steps":[
+      {"title":"Shortlist","desc":"Research universities, programs, scholarships, and internships."},
+      {"title":"Prepare","desc":"Gather transcripts, CV, references, personal statement, and language test scores."},
+      {"title":"Apply","desc":"Submit applications via university portals or centralized services."},
+      {"title":"Offer & Deposit","desc":"Accept offers and pay tuition deposit."},
+      {"title":"Visa","desc":"Apply for Student Visa and health insurance if required."},
+      {"title":"Arrive","desc":"Attend orientation, join student support, and settle in campus life."}
+    ]
+  },
+  "graduate_route":{
+    "subtitle":"Post-Study Work Opportunities",
+    "info":["Work visas depend on country: 1–3 years after graduation.","Gain experience in European industries and research."],
+    "aside":{"title":"Career Opportunities in Europe","text":"Top sectors: IT, healthcare, engineering, finance, arts, and research.","link":"https://ec.europa.eu/education/study-in-europe"}
+  },
+  "scholarships":[
+    {"title":"Erasmus+ Program","text":"Exchange and scholarship opportunities across Europe.","link":"https://erasmus-plus.ec.europa.eu/"},
+    {"title":"DAAD Scholarships (Germany)","text":"Funding for undergraduate and postgraduate studies in Germany.","link":"https://www.daad.de/en/"},
+    {"title":"University-Specific Awards","text":"Merit-based or need-based scholarships from European universities.","link":"#"}
+  ],
+  "eight_things": [
+    {"icon": "📘", "text": "Most master’s programs last 1–2 years with fast career entry."},
+    {"icon": "🎓", "text": "Professional accreditation and globally recognized certifications are widely available."},
+    {"icon": "🏡", "text": "On-campus accommodation is available for first-year international students."},
+    {"icon": "💼", "text": "Work part-time up to 40 hours per fortnight during study; full-time in vacations."},
+    {"icon": "🧭", "text": "Dedicated international student advisors assist with visa, academics, and welfare."},
+    {"icon": "⏳", "text": "Short-term programs, summer schools, and certificates are offered for professionals."},
+    {"icon": "💡", "text": "Scholarships and grants vary by university; check official websites regularly."},
+    {"icon": "🗣️", "text": "Pre-sessional English programs help meet language requirements."}
+  ],
+
+  "faq": [
+    {"q": "How long can I work after graduation?", "a": "Post-Study Work visa allows 2–4 years depending on your degree."},
+    {"q": "Do I need IELTS or TOEFL?", "a": "Yes, most European universities require them; PTE is also accepted."},
+    {"q": "When should I apply for scholarships?", "a": "Check deadlines 9–12 months before intake."},
+    {"q": "Can I work part-time while studying?", "a": "Yes, up to 40 hours per fortnight during study periods."},
+    {"q": "Is on-campus accommodation guaranteed?", "a": "Most universities provide housing for first-year students."},
+    {"q": "How early should I apply?", "a": "Ideally 6–12 months before course start."},
+    {"q": "Are tuition fees paid before visa?", "a": "Deposit is usually required to issue Confirmation of Enrolment (CoE)."},
+    {"q": "Can I take a gap year?", "a": "Yes, usually with valid reasons or work experience."}
+  ],
+
+  "newsletter": [
+    {
+      "title": "Stay Updated on European Education",
+      "description": "Subscribe for monthly updates on admissions, scholarships, visas, and study tips.",
+      "form": {
+        "email_placeholder": "you@email.com",
+        "button_text": "Subscribe",
+        "privacy_text": "We respect your privacy. Your email will only be used for newsletter updates."
+      },
+      "style": {
+        "section": "margin-top:50px; padding:40px 20px; background: linear-gradient(135deg, #e0f7fa, #ffffff); border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.08); max-width:700px; margin-left:auto; margin-right:auto;",
+        "title": "font-size:28px; font-weight:700; color:#00796b; margin-bottom:12px; text-align:center;",
+        "description": "font-size:16px; color:#4b5563; text-align:center; margin-bottom:24px;",
+        "input": "flex:1 1 250px; padding:12px 16px; border-radius:12px; border:1px solid #cbd5e1; font-size:16px; outline:none; transition: all 0.3s ease;",
+        "button": "padding:12px 24px; background:#00796b; color:#fff; font-weight:600; font-size:16px; border:none; border-radius:12px; cursor:pointer; transition: background 0.3s ease, transform 0.2s ease;",
+        "privacy": "font-size:13px; color:#6b7280; text-align:center; margin-top:16px;"
+      }
+    }
+  ]
+}

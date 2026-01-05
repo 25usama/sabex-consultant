@@ -1,0 +1,35 @@
+{
+  "whyUs": {
+    "mainText": {
+      "heading": "Why Choose SABEX?"
+    },
+    "content": {
+      "sections": [
+        {
+          "title": "Led by Experience & Integrity",
+          "paragraph": "Under the leadership of our CEO, Zakir Ullah, SABEX has earned a trusted reputation for transparency, professionalism, and success in global education consultancy. Our 12+ years of experience ensure that every student receives reliable and ethical guidance."
+        },
+        {
+          "title": "End-to-End Study Abroad Support",
+          "paragraph": "From university selection and admission to visa processing, accommodation, and pre-departure sessions, we offer a complete solution that covers every stage of your study abroad journey."
+        },
+        {
+          "title": "Personalized Counseling & Guidance",
+          "paragraph": "We believe every student’s dream is unique. Our one-on-one counseling sessions help you identify the right course, destination, and university based on your goals, academic profile, and financial preferences."
+        },
+        {
+          "title": "Strong Global Network",
+          "paragraph": "With partnerships across different universities in top countries, SABEX provides students with direct access to world-class institutions and opportunities for scholarships and career development."
+        },
+        {
+          "title": "Proven Success & Client Satisfaction",
+          "paragraph": "Our success is reflected in thousands of satisfied students who are now studying and working abroad. With a 95% visa success rate and countless success stories, SABEX is a name you can trust."
+        },
+        {
+          "title": "Commitment to Excellence & Transparency",
+          "paragraph": "We prioritize honesty, clear communication, and client satisfaction. Our pricing is transparent, our processes are smooth, and our support is continuous — from your first consultation to your arrival abroad."
+        }
+      ]
+    }
+  }
+}

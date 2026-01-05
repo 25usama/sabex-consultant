@@ -1,0 +1,128 @@
+{
+  "hero": {
+    "kicker": "Study in New Zealand",
+    "title": "Why Study in New Zealand? Quality Education, Safety, and Global Skills",
+    "lead": "New Zealand offers world-class universities, welcoming campuses, affordable living, and career-oriented programs.",
+    "stat": {
+      "value": "1 in 12",
+      "text": "international students choose New Zealand for higher education"
+    },
+    "description": "With strong research programs, practical learning, and student support, New Zealand provides pathways to global careers and residency.",
+    "image":"../../assets/images/services/study-newzealand.jpeg",
+    "highlights":[
+      {"title":"High-Quality Education","desc":"Globally recognized universities offering research and applied learning.","bg":"#e3f2fd","color":"#1565c0"},
+      {"title":"Safe & Welcoming","desc":"Safe environment with multicultural support for international students.","bg":"#fff3e0","color":"#ef6c00"},
+      {"title":"Work Opportunities","desc":"Part-time work during study, internships, and post-study work visas.","bg":"#e8f5e9","color":"#2e7d32"}
+    ],
+    "search":{"placeholder":"Course or keyword (e.g., 'Engineering', 'MBA')","levels":["Any level","Undergraduate","Masters","PhD","Short Courses"],"button":"Search"}
+  },
+  "benefits":{
+    "title":"Why Choose New Zealand Education",
+    "subtitle":"Key reasons international students select New Zealand.",
+    "items":[
+      {"fa":"fa-flask","title":"Research Excellence","desc":"Collaborate with research-driven universities in science, AI, and engineering.","icon":"research"},
+      {"fa":"fa-briefcase","title":"Career-Focused Learning","desc":"Internships and work-integrated learning enhance employability.","icon":"career"},
+      {"fa":"fa-globe","title":"Global Recognition","desc":"Degrees are recognized worldwide by employers.","icon":"global"},
+      {"fa":"fa-users","title":"Diverse Campus Life","desc":"Student clubs, mentoring programs, and international student networks.","icon":"diverse"},
+      {"fa":"fa-cogs","title":"Practical Experience","desc":"Hands-on experience through co-op and applied research programs.","icon":"practical"}
+    ]
+  },
+  "subjects":{
+    "title":"Popular Fields of Study in New Zealand",
+    "subtitle":"Programs with strong career prospects.",
+    "items":[
+      {"title":"Engineering & Technology","desc":"Industry-focused projects and internships.","image":"../../assets/images/engineer.jpeg","alt":"Engineering students"},
+      {"title":"IT & Computer Science","desc":"Collaborate with research labs and startups.","image":"../../assets/images/computer.jpeg","alt":"IT students"},
+      {"title":"Arts & Humanities","desc":"Creative arts, international relations, and cultural studies.","image":"../../assets/images/services/motivational-session.jpg","alt":""},
+      {"title":"Business & Management","desc":"MBA, leadership, and entrepreneurial programs.","image":"../../assets/images/business.jpeg","alt":"Business students"},
+      {"title":"Health & Life Sciences","desc":"Clinical research, public health, nursing, and biotech opportunities.","image":"../../assets/images/health.jpeg","alt":"Health Science students"}
+    ]
+  },
+  "media":{
+    "title":"Student Stories & Official NZ Resources",
+    "subtitle":"Videos and official guidance for students.",
+    "video":"https://www.youtube.com/embed/exampleNZStudyVideo",
+    "resources":[
+      {"title":"New Zealand Student Visa","link":"https://www.immigration.govt.nz/new-zealand-visas/options/study"},
+      {"title":"Study in New Zealand Portal","link":"https://www.studyinnewzealand.govt.nz/"},
+      {"title":"Scholarships & Funding","link":"https://www.studyinnewzealand.govt.nz/how-to-apply/scholarships"}
+    ],
+    "checklist":[
+      {"text":"Check visa eligibility and English proficiency (IELTS, TOEFL)"},
+      {"text":"Prepare academic transcripts, CV, references, personal statement"},
+      {"text":"Apply via university portals or centralized services"},
+      {"text":"Confirm offer and pay tuition deposit"},
+      {"text":"Arrange finances, housing, insurance, and health coverage"}
+    ]
+  },
+  "apply":{
+    "title":"How to Apply — Step-by-Step",
+    "subtitle":"From course selection to arrival in New Zealand.",
+    "steps":[
+      {"title":"Shortlist","desc":"Research universities, programs, internships, and scholarships."},
+      {"title":"Prepare","desc":"Gather transcripts, CV, references, personal statement, and English test scores."},
+      {"title":"Apply","desc":"Submit applications via university portals or centralized services."},
+      {"title":"Offer & Deposit","desc":"Accept offers and pay tuition deposit."},
+      {"title":"Visa","desc":"Apply for Student Visa and arrange health insurance."},
+      {"title":"Arrive","desc":"Attend orientation, join student support, and settle in campus life."}
+    ]
+  },
+    "testimonials": [
+    {"name": "Emily", "course": "MSc Data Analytics — University of Melbourne", "text": "Research and industry placements helped me build a strong career.", "img": "../../assets/images/why-aus/testi-emily.jpg"},
+    {"name": "Liam", "course": "MBA — University of Sydney", "text": "Networking with peers and faculty opened global opportunities.", "img": "../../assets/images/why-aus/testi-liam.jpg"},
+    {"name": "Sofia", "course": "BEng Civil Engineering — UNSW", "text": "Hands-on projects and internships shaped my professional skills.", "img": "../../assets/images/why-aus/testi-sofia.jpg"},
+    {"name": "Arjun", "course": "PhD Biotechnology — Monash University", "text": "Cutting-edge labs and mentorship prepared me for global research roles.", "img": "../../assets/images/why-aus/testi-arjun.jpg"}
+  ],
+
+  "graduate_route":{
+    "subtitle":"Post-Study Work Opportunities",
+    "info":["Post-study work visa allows 1–3 years of work depending on degree.","Gain practical experience in New Zealand’s job market."],
+    "aside":{"title":"Career Opportunities in New Zealand","text":"Top sectors: IT, healthcare, engineering, research, business, and environmental studies.","link":"https://www.immigration.govt.nz/new-zealand-visas/options/work"}
+  },
+  "scholarships":[
+    {"title":"New Zealand International Scholarships","text":"Fully-funded programs for international students.","link":"https://www.studyinnewzealand.govt.nz/how-to-apply/scholarships"},
+    {"title":"University Scholarships","text":"Merit-based awards from individual universities.","link":"#"},
+    {"title":"Research Grants","text":"For postgraduate research programs.","link":"#"}
+  ],
+  "eight_things": [
+    {"icon": "📘", "text": "Most master’s programs last 1–2 years with fast career entry."},
+    {"icon": "🎓", "text": "Professional accreditation and globally recognized certifications are widely available."},
+    {"icon": "🏡", "text": "On-campus accommodation is available for first-year international students."},
+    {"icon": "💼", "text": "Work part-time up to 40 hours per fortnight during study; full-time in vacations."},
+    {"icon": "🧭", "text": "Dedicated international student advisors assist with visa, academics, and welfare."},
+    {"icon": "⏳", "text": "Short-term programs, summer schools, and certificates are offered for professionals."},
+    {"icon": "💡", "text": "Scholarships and grants vary by university; check official websites regularly."},
+    {"icon": "🗣️", "text": "Pre-sessional English programs help meet language requirements."}
+  ],
+
+  "faq": [
+    {"q": "How long can I work after graduation?", "a": "Post-Study Work visa allows 2–4 years depending on your degree."},
+    {"q": "Do I need IELTS or TOEFL?", "a": "Yes, most New Zealand's universities require them; PTE is also accepted."},
+    {"q": "When should I apply for scholarships?", "a": "Check deadlines 9–12 months before intake."},
+    {"q": "Can I work part-time while studying?", "a": "Yes, up to 40 hours per fortnight during study periods."},
+    {"q": "Is on-campus accommodation guaranteed?", "a": "Most universities provide housing for first-year students."},
+    {"q": "How early should I apply?", "a": "Ideally 6–12 months before course start."},
+    {"q": "Are tuition fees paid before visa?", "a": "Deposit is usually required to issue Confirmation of Enrolment (CoE)."},
+    {"q": "Can I take a gap year?", "a": "Yes, usually with valid reasons or work experience."}
+  ],
+
+  "newsletter": [
+    {
+      "title": "Stay Updated on New Zealand Education",
+      "description": "Subscribe for monthly updates on admissions, scholarships, visas, and study tips.",
+      "form": {
+        "email_placeholder": "you@email.com",
+        "button_text": "Subscribe",
+        "privacy_text": "We respect your privacy. Your email will only be used for newsletter updates."
+      },
+      "style": {
+        "section": "margin-top:50px; padding:40px 20px; background: linear-gradient(135deg, #e0f7fa, #ffffff); border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.08); max-width:700px; margin-left:auto; margin-right:auto;",
+        "title": "font-size:28px; font-weight:700; color:#00796b; margin-bottom:12px; text-align:center;",
+        "description": "font-size:16px; color:#4b5563; text-align:center; margin-bottom:24px;",
+        "input": "flex:1 1 250px; padding:12px 16px; border-radius:12px; border:1px solid #cbd5e1; font-size:16px; outline:none; transition: all 0.3s ease;",
+        "button": "padding:12px 24px; background:#00796b; color:#fff; font-weight:600; font-size:16px; border:none; border-radius:12px; cursor:pointer; transition: background 0.3s ease, transform 0.2s ease;",
+        "privacy": "font-size:13px; color:#6b7280; text-align:center; margin-top:16px;"
+      }
+    }
+  ]
+}

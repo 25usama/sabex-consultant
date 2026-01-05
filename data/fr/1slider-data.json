@@ -1,0 +1,53 @@
+{
+  "slides": [
+    {
+      "active": true,
+      "image": "",
+      "title": "Empowering Dreams Through Global Education",
+      "subtitle": "SABEX – Your Trusted Partner for Study Abroad, Language Training & International Admissions",
+      "navButtonText": "Welcome"
+    },
+    {
+      "active": false,
+      "image": "",
+      "title": "Explore Top Study Destinations",
+      "subtitle": "UK, Canada, Australia, Europe, Cyprus, Turkey & More – Begin Your Academic Journey with SABEX",
+      "navButtonText": "Destinations"
+    },
+    {
+      "active": false,
+      "image": "",
+      "title": "Master Global Languages with Experts",
+      "subtitle": "IELTS, TOEFL, PTE, and Language Preparation Courses Designed for Your International Success",
+      "navButtonText": "Language Courses"
+    },
+    {
+      "active": false,
+      "image": "",
+      "title": "Led by Vision, Driven by Excellence",
+      "subtitle": "Guided by Mr Zakir Ullah (Founder & CEO) – Inspiring Students Toward a Brighter Global Future",
+      "navButtonText": "Meet Our CEO"
+    },
+    {
+      "active": false,
+      "image": "",
+      "title": "Student Accommodation & Support",
+      "subtitle": "From Pre-Departure to Post-Arrival Assistance – SABEX Ensures a Smooth and Comfortable Transition",
+      "navButtonText": "Student Support"
+    },
+    {
+      "active": false,
+      "image": "",
+      "title": "Transforming Ambitions into Achievements",
+      "subtitle": "Hundreds of Successful Students Now Studying Across the Globe with SABEX Guidance",
+      "navButtonText": "Success Stories"
+    },
+    {
+      "active": false,
+      "image": "",
+      "title": "Why Choose SABEX?",
+      "subtitle": "Professionalism, Transparency, and Personalized Consultancy for Your Study Abroad Journey",
+      "navButtonText": "Why Us"
+    }
+  ]
+}

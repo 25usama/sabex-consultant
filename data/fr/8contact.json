@@ -1,0 +1,60 @@
+{
+  "contact": {
+    "mainText": {
+      "span": "Start your journey with confidence — reach out to Moscow Visa Consultant for professional guidance and quick visa processing.",
+      "heading": "Get In Touch"
+    },
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "subject": "Visa Type (e.g. Tourist, Business, Student)",
+      "contactMethod": {
+        "label": "Preferred Contact Method",
+        "options": [
+          {
+            "value": "telephone",
+            "label": "Telephone"
+          },
+          {
+            "value": "whatsapp",
+            "label": "WhatsApp"
+          },
+          {
+            "value": "email",
+            "label": "Email"
+          }
+        ]
+      },
+      "contactNumber": "Contact Number (with country code)",
+      "budget": {
+        "placeholder": "Choose your estimated budget for visa services",
+       "options": [
+  "Under €5000",
+  "€5000 - €8000",
+  "€8000 - €12000",
+  "Above €12000"
+]
+
+      },
+      "message": "Tell us about your visa needs or questions...",
+      "submitButton": "Submit Request",
+      "errors": {
+        "name": "Please enter your full name.",
+        "email": "Enter a valid email address.",
+        "subject": "Specify the type of visa you're interested in.",
+        "contactMethod": "Select a contact method.",
+        "contactNumber": "Provide your active contact number.",
+        "budget": "Please select your budget range.",
+        "message": "Write a short message or inquiry."
+      }
+    },
+    "modalMessages": {
+      "success": "Thanks! Your request has been sent. We'll contact you shortly.",
+      "error": "Something went wrong. Please try again later.",
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "selectBudget": "Please choose a budget option.",
+      "okButton": "Okay"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "copyright": "Copyright © 2010-2025 || All Rights Reserved by",
+    "poweredBy": "Developed by ",
+    "span": "Developer_Usama_JDN",
+    "logoLinks": [
+      {
+        "url": "",
+        "image": "assets/images/mvc-main-logo.png",
+        "alt": ""
+      },
+      {
+        "url": "",
+        "image": "assets/images/russian-visa-support.png",
+        "alt": ""
+      },
+      {
+        "url": "",
+        "image": "assets/images/visa-hub-logo.png",
+        "alt": ""
+      }
+    ]
+  }
+  

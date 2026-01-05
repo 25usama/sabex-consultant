@@ -1,0 +1,140 @@
+{
+  "testimonials": [
+    {
+      "img": "../../assets/images/success/IMG-20251127-WA0012.jpg",
+      "name": "Hussain Ali",
+      "course": "MA Global Political Economy — Goldsmiths",
+      "text": "My chances of getting employment increased a lot. The university's career team helped me prepare interviews."
+    },
+    {
+      "img": "../../assets/images/success/marium-cyprus.jpg",
+      "name": "Abrar",
+      "course": "BSc Biomedical Science — University of Kent",
+      "text": "Hands-on labs and personalised mentoring made my transition to research roles much smoother."
+    },
+    {
+      "img": "../../assets/images/success/areeba-uk.jpg",
+      "name": "Saif Ali",
+      "course": "LLM International Tax Law — Bournemouth",
+      "text": "The programme's practical workshops helped me secure a legal placement in a top firm."
+    }
+  ],
+  "graduate_route": {
+    "subtitle": "The Graduate Route lets eligible international students work or look for work after completing a degree.",
+    "info": [
+      "Typical duration: up to 2 years for most undergraduate/postgraduate qualifications (PhD students: up to 3 years). Always confirm current rules on gov.uk.",
+      "No job offer required: you can look for work, take internships or start a business.",
+      "Eligibility: you must hold a valid Student visa and a valid degree from a UK higher education provider."
+    ],
+    "aside": {
+      "title": "Career outcomes",
+      "text": "Top employers in finance, tech and healthcare recruit UK graduates year-round.",
+      "note": "Note: immigration rules may change. Check gov.uk before applying.",
+      "link": "https://www.gov.uk/graduate-visa"
+    }
+  },
+  "scholarships": [
+    {
+      "title": "Chevening",
+      "text": "Prestigious fully-funded scholarships for one-year master’s degrees (country-specific). Deadlines vary by country.",
+      "link": "https://www.chevening.org/"
+    },
+    {
+      "title": "Commonwealth & university awards",
+      "text": "Commonwealth and university-specific scholarships support students from eligible countries — search university pages for exact listings.",
+      "link": "https://study-uk.britishcouncil.org/"
+    },
+    {
+      "title": "Short-term funding",
+      "text": "Bursaries, departmental awards and research assistant positions — check with departments directly."
+    }
+  ],
+  "eight_things": [
+    {
+      "icon": "📘",
+      "text": "Many master’s degrees in the UK are completed in just one year, helping you save money and return to work sooner."
+    },
+    {
+      "icon": "🎓",
+      "text": "Many UK programmes offer professional accreditation—look for terms like “Accredited by…” on course pages."
+    },
+    {
+      "icon": "🏡",
+      "text": "Many universities offer guaranteed accommodation for first-year international students."
+    },
+    {
+      "icon": "💼",
+      "text": "Part-time work rules depend on your visa type—always check the official guidance at gov.uk.",
+      "link": "https://www.gov.uk/student-visa"
+    },
+    {
+      "icon": "🧭",
+      "text": "Most campuses have dedicated international student advisors to help with visas, welfare, and academic support."
+    },
+    {
+      "icon": "⏳",
+      "text": "The UK offers a wide range of short courses, professional diplomas, and executive education for working individuals."
+    },
+    {
+      "icon": "💡",
+      "text": "Scholarships are often country-specific. Always check your chosen university’s “International Scholarships” page."
+    },
+    {
+      "icon": "🗣️",
+      "text": "If you fall slightly short of language requirements, you can join a pre-sessional English course before your programme begins."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long can I stay in the UK after I graduate?",
+      "a": "Graduates can apply for the Graduate Route: up to 2 years for bachelor's/master’s and 3 years for PhD. Always verify the latest rules on gov.uk."
+    },
+    {
+      "q": "Do I need IELTS or another English test?",
+      "a": "Most universities require IELTS/TOEFL/PTE. Some accept MOI (Medium of Instruction) or offer pre-sessional English courses."
+    },
+    {
+      "q": "When should I apply for scholarships?",
+      "a": "Major scholarships open 9–12 months before intake. University grants often close 3–6 months before classes begin."
+    },
+    {
+      "q": "Can I work part-time while studying?",
+      "a": "Most students on a Student Visa can work up to 20 hours per week during term-time. Always check your visa conditions."
+    },
+    {
+      "q": "Is on-campus accommodation guaranteed?",
+      "a": "Many universities guarantee accommodation for first-year international students if you apply before the deadline."
+    },
+    {
+      "q": "How early should I apply for a UK university?",
+      "a": "Ideally 6–12 months before your course begins, especially for competitive programmes or visa-sensitive timelines."
+    },
+    {
+      "q": "Are tuition fees paid before the visa?",
+      "a": "Most universities require a CAS deposit before issuing the CAS letter. Full tuition is usually paid after arrival."
+    },
+    {
+      "q": "Do UK universities accept gap years?",
+      "a": "Yes. Most institutions accept reasonable study gaps if supported with valid experience, work history, or explanation."
+    }
+  ],
+"newsletter": [
+{
+  "title": "Stay Updated",
+  "description": "Subscribe to receive monthly updates on deadlines, scholarships, visa announcements, and study planning tips.",
+  "form": {
+    "email_placeholder": "you@email.com",
+    "button_text": "Subscribe",
+    "privacy_text": "We respect your privacy. Your email will only be used for newsletter updates."
+  },
+  "style": {
+    "section": "margin-top:50px; padding:40px 20px; background: linear-gradient(135deg, #f0f6ff, #ffffff); border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.08); max-width:700px; margin-left:auto; margin-right:auto;",
+    "title": "font-size:28px; font-weight:700; color:#1a2c47; margin-bottom:12px; text-align:center;",
+    "description": "font-size:16px; color:#4b5563; text-align:center; margin-bottom:24px;",
+    "input": "flex:1 1 250px; padding:12px 16px; border-radius:12px; border:1px solid #cbd5e1; font-size:16px; outline:none; transition: all 0.3s ease;",
+    "button": "padding:12px 24px; background:#2563eb; color:#fff; font-weight:600; font-size:16px; border:none; border-radius:12px; cursor:pointer; transition: background 0.3s ease, transform 0.2s ease;",
+    "privacy": "font-size:13px; color:#6b7280; text-align:center; margin-top:16px;"
+  }
+}
+]
+}

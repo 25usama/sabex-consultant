@@ -1,0 +1,54 @@
+{
+  "logo": "assets/images/LOGO.png",
+  "logo1": "../../assets/images/LOGO.png",
+  "navLinks": [
+    {"name": "Home", "href": "././#home"},
+    {"name": "About US", "href": "#about-us"},
+    {
+      "name": "Destinations",
+      "href": "#destination",
+      "submenu": [
+        {"name": "UK", "href": "././pages/destinations/study-in-uk.php"},
+        {"name": "USA", "href": "././pages/destinations/study-in-usa.php"},
+        {"name": "Australia", "href": "././pages/destinations/study-in-australia.php"},
+        {"name": "New Zealand", "href": "././pages/destinations/study-in-newzealand.php"},
+        {"name": "Canada", "href": "././pages/destinations/study-in-canada.php"},
+        {"name": "Europe", "href": "././pages/destinations/study-in-europe.php"}
+      ], 
+      "submenuPage": [
+        {"name": "UK", "href": "../destinations/study-in-uk.php"},
+        {"name": "USA", "href": "../destinations/study-in-usa.php"},
+        {"name": "Australia", "href": "../destinations/study-in-australia.php"},
+        {"name": "New Zealand", "href": "../destinations/study-in-newzealand.php"},
+        {"name": "Canada", "href": "../destinations/study-in-canada.php"},
+        {"name": "Europe", "href": "../destinations/study-in-europe.php"}
+      ]
+    },
+    {
+      "name": "Services",
+      "href": "#services",
+      "submenu": [
+        {"name": "Study Abroad", "href": "././pages/services/study-abroad.php"},
+        {"name": "Language Courses", "href": "././pages/services/language-courses.php"},
+        {"name": "Documents & Visa Filing", "href": "././pages/services/Docs-and-visa-filing.php"},
+        {"name": "Accomodation Assistance", "href": "././pages/services/accomodation-assistance.php"}
+      ],
+      "submenuPage": [
+        {"name": "Study Abroad", "href": "../services/study-abroad.php"},
+        {"name": "Language Courses", "href": "../services/language-courses.php"},
+        {"name": "Documents & Visa Filing", "href": "../services/Docs-and-visa-filing.php"},
+        {"name": "Accomodation Assistance", "href": "../services/accomodation-assistance.php"}
+      ],
+        "submenuAnotherPage": [
+        {"name": "Study Abroad", "href": "../pages/services/study-abroad.php"},
+        {"name": "Language Courses", "href": "language-courses.php"},
+        {"name": "Documents & Visa Filing", "href": "././pages/services/Docs-and-visa-filing.php"},
+        {"name": "Accomodation Assistance", "href": "././pages/services/accomodation-assistance.php"}
+      ]
+    },
+    {"name": "Team & Experts", "href": "#team"},
+    {"name": "Success Stories", "href": "#success"},
+    {"name": "Our Blogs", "href": "blog/"},
+    {"name": "Contact", "href": "#contact"}
+  ]
+}

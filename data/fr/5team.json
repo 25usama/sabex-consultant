@@ -1,0 +1,29 @@
+{
+  "mainTextt": {
+    "subtitle": "Meet the Professionals Guiding You to Global Success",
+    "title": "Our Team & Experts"
+  },
+  "technologies": [
+    {
+      "image": "assets/images/team/ceo.jpg",
+      "alt": "",
+      "heading": "Mr. Zakir Ullah",
+      "description": "CEO & FOUNDER",
+      "intro": "With over 10 years of leadership experience, he oversees strategic planning, partnerships, and company growth."
+    },
+    {
+      "image": "assets/images/team/md.jpg",
+      "alt": "CAD/CAM",
+      "heading": "Mr. Muhammad Ayaz",
+      "description": "Operational Manager",
+      "intro": "Country Manager for Pakistan, managing operations, client relations, and end-to-end application processes nationwide. With a solid educational background and years of experience, he ensures smooth workflow, accurate documentation, and trusted guidance for students and families."
+    },
+    {
+      "image": "assets/images/team/assistant.jpg",
+      "alt": "",
+      "heading": "Muhammad Abdal",
+      "description": "Educational Counselor",
+      "intro": "Country Manager for KSA, responsible for overseeing student counseling, partner coordination, and application support across Saudi Arabia. Holds a strong academic background and has extensive experience guiding international students in selecting programs and preparing successful applications."
+    }
+  ]
+}

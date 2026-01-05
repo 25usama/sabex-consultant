@@ -1,0 +1,211 @@
+{
+  "hero": {
+    "kicker": "Study in Australia",
+    "title": "Why Study in Australia? World-Class Education, Adventure, and Career Opportunities",
+    "lead": "Australia offers top-ranked universities, strong research programs, multicultural campuses, and pathways to global careers.",
+    "stat": {
+      "value": "1 in 5",
+      "text": "international students choose Australia for higher education"
+    },
+    "image": "../../assets/images/services/visit-australia-nz-azerbaijan.jpg",
+    "highlights": [
+      {
+        "title": "Research Excellence",
+        "desc": "Engage with globally recognized research centers in biotechnology, AI, and environmental sciences.",
+        "bg": "#e0f7fa",
+        "color": "#00796b"
+      },
+      {
+        "title": "Multicultural Environment",
+        "desc": "Experience diverse cultures and inclusive campuses with strong international student support.",
+        "bg": "#fff3e0",
+        "color": "#ef6c00"
+      },
+      {
+        "title": "Work Opportunities",
+        "desc": "Benefit from part-time work options, internships, and post-study work visas to gain practical experience.",
+        "bg": "#e8f5e9",
+        "color": "#2e7d32"
+      }
+    ],
+    "search": {
+      "placeholder": "Course or keyword (e.g., 'Engineering', 'Business', 'Data Science')",
+      "levels": ["Any level", "Undergraduate", "Masters", "PhD", "Short Courses"],
+      "button": "Search"
+    }
+  },
+
+  "benefits": {
+    "title": "Why Choose Australian Education",
+    "subtitle": "Practical and professional reasons international students select Australia.",
+    "items": [
+      {
+        "fa": "fa-flask",
+        "title": "High-Quality Research",
+        "desc": "Access world-class research facilities in medicine, technology, and environmental sciences.",
+        "icon": "research"
+      },
+      {
+        "fa": "fa-briefcase",
+        "title": "Career-Focused Programs",
+        "desc": "Industry-integrated learning, internships, and networking opportunities with Australian companies.",
+        "icon": "career"
+      },
+      {
+        "fa": "fa-globe",
+        "title": "Global Recognition",
+        "desc": "Australian degrees are recognized worldwide and highly respected by employers.",
+        "icon": "global"
+      },
+      {
+        "fa": "fa-users",
+        "title": "Diverse Campus Life",
+        "desc": "Participate in clubs, societies, cultural events, and international student programs.",
+        "icon": "diverse"
+      },
+      {
+        "fa": "fa-cogs",
+        "title": "Practical Experience",
+        "desc": "Access co-op programs, work placements, and applied research opportunities.",
+        "icon": "practical"
+      }
+    ]
+  },
+
+  "subjects": {
+    "title": "Popular Fields of Study in Australia",
+    "subtitle": "Programs with strong career prospects and global relevance.",
+    "items": [
+       {
+        "title": "Information Technology & AI",
+        "desc": "Collaborate with AI labs, startups, and research centers.",
+        "image": "../../assets/images/computer.jpeg",
+        "alt": "IT students"
+      },
+      {
+        "title": "Engineering & Technology",
+        "desc": "Hands-on labs, innovative projects, and opportunities in Australia’s advanced industries.",
+        "image": "../../assets/images/engineer.jpeg",
+        "alt": "Engineering students"
+      },
+      {
+        "title": "Business & Management",
+        "desc": "MBA, leadership, and entrepreneurship programs with strong industry ties.",
+        "image": "../../assets/images/business.jpeg",
+        "alt": "Business students"
+      },
+      {
+        "title": "Health & Life Sciences",
+        "desc": "Clinical research, public health, nursing, and biotechnology opportunities.",
+        "image": "../../assets/images/health.jpeg",
+        "alt": "Health Science students"
+      },
+      {
+        "title": "Arts & Humanities",
+        "desc": "Creative arts, international relations, and cultural studies with global perspectives.",
+        "image": "../../assets/images/services/motivational-session.jpg",
+        "alt": ""
+      }
+    ]
+  },
+
+  "media": {
+    "title": "Student Stories & Official Australian Resources",
+    "subtitle": "Videos and guidance from universities and government portals.",
+    "video": "https://www.youtube.com/embed/exampleAustraliaStudyVideo",
+    "resources": [
+      {"title": "Australian Student Visa — Official Guidance", "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"},
+      {"title": "Study in Australia — Official Portal", "link": "https://www.studyinaustralia.gov.au/"},
+      {"title": "Scholarships & Funding", "link": "https://www.studyinaustralia.gov.au/English/Australian-Education/Scholarships"}
+    ],
+    "checklist": [
+      {"text": "Check visa eligibility and English proficiency (IELTS, TOEFL, PTE)"},
+      {"text": "Prepare academic transcripts, CV, references, personal statement"},
+      {"text": "Apply via university portals or centralized application services"},
+      {"text": "Confirm offer and pay tuition deposit"},
+      {"text": "Arrange finances, accommodation, insurance, and health coverage"}
+    ]
+  },
+
+  "apply": {
+    "title": "How to Apply — Step-by-Step",
+    "subtitle": "From program selection to arrival in Australia.",
+    "steps": [
+      {"title": "Shortlist", "desc": "Research universities, courses, scholarships, and career outcomes."},
+      {"title": "Prepare", "desc": "Gather transcripts, CV, references, personal statement, and English test scores."},
+      {"title": "Apply", "desc": "Submit applications via university portals or centralized services."},
+      {"title": "Offer & Deposit", "desc": "Accept offers and pay tuition deposit to secure admission."},
+      {"title": "Visa", "desc": "Apply for Student Visa (subclass 500) and health insurance requirements."},
+      {"title": "Arrive", "desc": "Attend orientation, join student support programs, and settle in campus life."}
+    ]
+  },
+
+  "testimonials": [
+    {"name": "Emily", "course": "MSc Data Analytics — University of Melbourne", "text": "Research and industry placements helped me build a strong career.", "img": "../../assets/images/why-aus/testi-emily.jpg"},
+    {"name": "Liam", "course": "MBA — University of Sydney", "text": "Networking with peers and faculty opened global opportunities.", "img": "../../assets/images/why-aus/testi-liam.jpg"},
+    {"name": "Sofia", "course": "BEng Civil Engineering — UNSW", "text": "Hands-on projects and internships shaped my professional skills.", "img": "../../assets/images/why-aus/testi-sofia.jpg"},
+    {"name": "Arjun", "course": "PhD Biotechnology — Monash University", "text": "Cutting-edge labs and mentorship prepared me for global research roles.", "img": "../../assets/images/why-aus/testi-arjun.jpg"}
+  ],
+
+  "graduate_route": {
+    "subtitle": "Post-Study Work Opportunities",
+    "info": [
+      "Temporary Graduate visa (subclass 485) allows 2–4 years work depending on degree.",
+      "No job offer required to start post-study work.",
+      "International students can gain practical experience in Australia."
+    ],
+    "aside": {
+      "title": "Career Opportunities in Australia",
+      "text": "Top sectors: technology, healthcare, engineering, finance, and research.",
+      "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485"
+    }
+  },
+
+  "scholarships": [
+    {"title": "Australia Awards Scholarships", "text": "Fully-funded programs for international students.", "link": "https://www.dfat.gov.au/people-to-people/australia-awards"},
+    {"title": "University Scholarships", "text": "Merit-based, need-based, and departmental awards from Australian universities.", "link": "https://www.studyinaustralia.gov.au/English/Australian-Education/Scholarships"},
+    {"title": "Research Grants", "text": "For PhD and research-intensive programs.", "link": "#"}
+  ],
+
+  "eight_things": [
+    {"icon": "📘", "text": "Most master’s programs last 1–2 years with fast career entry."},
+    {"icon": "🎓", "text": "Professional accreditation and globally recognized certifications are widely available."},
+    {"icon": "🏡", "text": "On-campus accommodation is available for first-year international students."},
+    {"icon": "💼", "text": "Work part-time up to 40 hours per fortnight during study; full-time in vacations."},
+    {"icon": "🧭", "text": "Dedicated international student advisors assist with visa, academics, and welfare."},
+    {"icon": "⏳", "text": "Short-term programs, summer schools, and certificates are offered for professionals."},
+    {"icon": "💡", "text": "Scholarships and grants vary by university; check official websites regularly."},
+    {"icon": "🗣️", "text": "Pre-sessional English programs help meet language requirements."}
+  ],
+
+  "faq": [
+    {"q": "How long can I work after graduation?", "a": "Post-Study Work visa allows 2–4 years depending on your degree."},
+    {"q": "Do I need IELTS or TOEFL?", "a": "Yes, most Australian universities require them; PTE is also accepted."},
+    {"q": "When should I apply for scholarships?", "a": "Check deadlines 9–12 months before intake."},
+    {"q": "Can I work part-time while studying?", "a": "Yes, up to 40 hours per fortnight during study periods."},
+    {"q": "Is on-campus accommodation guaranteed?", "a": "Most universities provide housing for first-year students."},
+    {"q": "How early should I apply?", "a": "Ideally 6–12 months before course start."},
+    {"q": "Are tuition fees paid before visa?", "a": "Deposit is usually required to issue Confirmation of Enrolment (CoE)."},
+    {"q": "Can I take a gap year?", "a": "Yes, usually with valid reasons or work experience."}
+  ],
+
+  "newsletter": [
+    {
+      "title": "Stay Updated on Australian Education",
+      "description": "Subscribe for monthly updates on admissions, scholarships, visas, and study tips.",
+      "form": {
+        "email_placeholder": "you@email.com",
+        "button_text": "Subscribe",
+        "privacy_text": "We respect your privacy. Your email will only be used for newsletter updates."
+      },
+      "style": {
+        "section": "margin-top:50px; padding:40px 20px; background: linear-gradient(135deg, #e0f7fa, #ffffff); border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.08); max-width:700px; margin-left:auto; margin-right:auto;",
+        "title": "font-size:28px; font-weight:700; color:#00796b; margin-bottom:12px; text-align:center;",
+        "description": "font-size:16px; color:#4b5563; text-align:center; margin-bottom:24px;",
+        "input": "flex:1 1 250px; padding:12px 16px; border-radius:12px; border:1px solid #cbd5e1; font-size:16px; outline:none; transition: all 0.3s ease;",
+        "button": "padding:12px 24px; background:#00796b; color:#fff; font-weight:600; font-size:16px; border:none; border-radius:12px; cursor:pointer; transition: background 0.3s ease, transform 0.2s ease;",
+        "privacy": "font-size:13px; color:#6b7280; text-align:center; margin-top:16px;"
+      }
+    }
+  ]
+}

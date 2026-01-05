@@ -1,0 +1,212 @@
+{
+  "hero": {
+    "kicker": "Study in the US",
+    "title": "Why Study in the United States? Innovation, Global Recognition, and Career Growth",
+    "lead": "US universities provide world-class education, cutting-edge research opportunities, vibrant campus life, and strong connections to top employers globally.",
+    "stat": {
+      "value": "1 in 3",
+      "text": "global tech and business leaders studied in the US"
+    },
+    "description": "From research-driven universities to professional development programs, US institutions offer pathways that enhance skills, employability, and global networking.",
+    "image": "../../assets/images/services/study-newzealand.jpeg",
+    "highlights": [
+      {
+        "title": "Innovation Hubs",
+        "desc": "Explore Silicon Valley, Boston biotech centers, and dynamic startup ecosystems.",
+        "bg": "#e0f2ff",
+        "color": "#1d4ed8"
+      },
+      {
+        "title": "Global Alumni Network",
+        "desc": "Connect with an extensive alumni community across industries worldwide.",
+        "bg": "#fff0f6",
+        "color": "#d63384"
+      },
+      {
+        "title": "Flexible Programs",
+        "desc": "Choose from short-term certificates, professional diplomas, summer schools, or full degree programs.",
+        "bg": "#f0fff4",
+        "color": "#15803d"
+      }
+    ],
+    "search": {
+      "placeholder": "Course or keyword (e.g., 'MBA', 'Data Science', 'AI')",
+      "levels": ["Any level", "Undergraduate", "Masters", "PhD", "Short Courses"],
+      "button": "Search"
+    }
+  },
+
+  "benefits": {
+    "title": "Why Choose a US Education",
+    "subtitle": "Practical and professional reasons international students select the US.",
+    "items": [
+      {
+        "fa": "fa-flask",
+        "title": "Cutting-edge Research",
+        "desc": "Engage in pioneering research in AI, biotech, climate science, and robotics.",
+        "icon": "research"
+      },
+      {
+        "title": "Career-focused Learning",
+        "desc": "Gain hands-on experience through internships, industry projects, and entrepreneurship programs.",
+        "icon": "career",
+        "fa": "fa-briefcase"
+      },
+      {
+        "title": "Global Recognition",
+        "desc": "US degrees are recognized worldwide, opening doors to global careers.",
+        "icon": "global",
+        "fa": "fa-globe"
+      },
+      {
+        "title": "Diverse Campus Life",
+        "desc": "Participate in cultural events, student clubs, mentoring programs, and international student support services.",
+        "icon": "diverse",
+        "fa": "fa-users"
+      },
+      {
+        "title": "Practical Experience",
+        "desc": "Access co-op programs, internships, and applied research opportunities.",
+        "icon": "practical",
+        "fa": "fa-cogs"
+      }
+    ]
+  },
+
+  "subjects": {
+    "title": "Popular Fields of Study in the US",
+    "subtitle": "High-demand programs with strong career prospects.",
+    "items": [
+      {
+        "title": "Computer Science & AI",
+        "desc": "Work with top research labs, AI startups, and tech leaders.",
+        "image": "../../assets/images/computer.jpeg",
+        "alt": "Computer Science students"
+      },
+      {
+        "title": "Business & Management",
+        "desc": "MBA programs, entrepreneurship hubs, leadership courses, and global networking.",
+        "image": "../../assets/images/business.jpeg",
+        "alt": "Business students"
+      },
+      {
+        "title": "Engineering & Technology",
+        "desc": "Hands-on labs, innovation challenges, and internships in top engineering firms.",
+        "image": "../../assets/images/engineer.jpeg",
+        "alt": "Engineering students"
+      },
+      {
+        "title": "Health & Life Sciences",
+        "desc": "Clinical research, public health programs, and biotechnology opportunities.",
+        "image": "../../assets/images/health.jpeg",
+        "alt": "Health Science students"
+      },
+      {
+        "title": "Arts & Social Sciences",
+        "desc": "Creative arts, international relations, and humanities programs with global perspectives.",
+        "image": "../../assets/images/services/study-newzealand.jpeg",
+        "alt": "Arts students"
+      }
+    ]
+  },
+
+  "media": {
+    "title": "Student Stories & Official US Resources",
+    "subtitle": "Reliable videos and guidance from US institutions and government portals.",
+    "video": "https://www.youtube.com/embed/exampleUSStudyVideo",
+    "resources": [
+      {"title": "US Student Visa — Official Guidance", "link": "https://travel.state.gov/content/travel/en/us-visas/study.html"},
+      {"title": "EducationUSA — Official Guidance", "link": "https://educationusa.state.gov"},
+      {"title": "Scholarship Opportunities", "link": "https://www.scholarships.com"}
+    ],
+    "checklist": [
+      {"text": "Check eligibility and English proficiency (TOEFL, IELTS, Duolingo)"},
+      {"text": "Prepare transcripts, CV, references, personal statement"},
+      {"text": "Apply through university portals or Common App"},
+      {"text": "Confirm offer and pay tuition deposit"},
+      {"text": "Arrange finances, housing, insurance, and health coverage"}
+    ]
+  },
+
+  "apply": {
+    "title": "How to Apply — Step-by-Step",
+    "subtitle": "From program selection to arrival in the US.",
+    "steps": [
+      {"title": "Shortlist", "desc": "Research universities, programs, internships, and scholarships."},
+      {"title": "Prepare", "desc": "Gather transcripts, CV, references, personal statement, and English test scores."},
+      {"title": "Apply", "desc": "Submit applications via university portals or Common App."},
+      {"title": "Offer & Deposit", "desc": "Accept offers and pay tuition deposit to secure admission."},
+      {"title": "Visa", "desc": "Apply for F-1 Student Visa and pay SEVIS fee."},
+      {"title": "Arrive", "desc": "Attend orientation, join student services, and settle in campus life."}
+    ]
+  },
+
+  "testimonials": [
+    {"name": "Aisha", "course": "MSc Data Science — MIT", "text": "Industry connections and internships boosted my career.", "img": "../../assets/images/why-us/testi-aisha.jpg"},
+    {"name": "Ahmad", "course": "MBA — Harvard", "text": "Collaborative environment and networking were game changers.", "img": "../../assets/images/why-us/testi-carlos.jpg"},
+    {"name": "Kaleem", "course": "BSc Engineering — Stanford", "text": "Hands-on labs and research shaped my professional skills.", "img": "../../assets/images/why-us/testi-mei.jpg"},
+    {"name": "Jamal", "course": "PhD Biomedicine — Johns Hopkins", "text": "Research opportunities prepared me for global impact.", "img": "../../assets/images/why-us/testi-jamal.jpg"}
+  ],
+
+  "graduate_route": {
+    "subtitle": "Optional Practical Training (OPT) — Work after Graduation",
+    "info": [
+      "Duration: up to 12 months (STEM fields can extend up to 24 months).",
+      "No job offer required to start OPT.",
+      "Must hold a valid F-1 visa and US degree."
+    ],
+    "aside": {
+      "title": "Career Opportunities in the US",
+      "text": "Top employers in tech, finance, healthcare, and research hire international graduates throughout the year.",
+      "link": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment"
+    }
+  },
+
+  "scholarships": [
+    {"title": "Fulbright Scholarships", "text": "Fully-funded programs for international students.", "link": "https://foreign.fulbrightonline.org"},
+    {"title": "EducationUSA Grants", "text": "Various assistantships, fellowships, and university-specific awards.", "link": "https://educationusa.state.gov"},
+    {"title": "University Scholarships", "text": "Merit-based, need-based, and departmental awards from US universities.", "link": "#"}
+  ],
+
+  "eight_things": [
+    {"icon": "📘", "text": "Most master's programs are 1–2 years, helping fast career entry."},
+    {"icon": "🎓", "text": "Professional accreditation and industry-recognized certifications are widely available."},
+    {"icon": "🏡", "text": "On-campus housing is provided for first-year international students."},
+    {"icon": "💼", "text": "Part-time work depends on visa; on-campus work and internships are allowed."},
+    {"icon": "🧭", "text": "Dedicated international advisors assist with visa, academics, and welfare."},
+    {"icon": "⏳", "text": "Short-term programs, summer schools, and certificates are available for professionals."},
+    {"icon": "💡", "text": "Scholarships vary by university; always check official pages."},
+    {"icon": "🗣️", "text": "Pre-sessional English courses help students meet language requirements."}
+  ],
+
+  "faq": [
+    {"q": "How long can I stay after graduation?", "a": "OPT allows 12 months (STEM 24 months)."},
+    {"q": "Do I need TOEFL or IELTS?", "a": "Yes, most US universities require them; some accept Duolingo."},
+    {"q": "When to apply for scholarships?", "a": "Check deadlines 9–12 months before intake."},
+    {"q": "Can I work part-time while studying?", "a": "F-1 visa allows up to 20 hours/week on-campus; off-campus requires permission."},
+    {"q": "Is on-campus accommodation guaranteed?", "a": "Most universities provide housing for first-year international students."},
+    {"q": "How early should I apply?", "a": "Ideally 6–12 months before the start date."},
+    {"q": "Are tuition fees paid before visa?", "a": "Deposit is usually required to issue I-20; full fees depend on university."},
+    {"q": "Do US universities accept gap years?", "a": "Yes, usually with valid reason or work experience."}
+  ],
+
+  "newsletter": [
+    {
+      "title": "Stay Updated on US Education",
+      "description": "Subscribe for monthly updates on admissions, scholarships, visas, and study tips.",
+      "form": {
+        "email_placeholder": "you@email.com",
+        "button_text": "Subscribe",
+        "privacy_text": "We respect your privacy. Your email will only be used for newsletter updates."
+      },
+      "style": {
+        "section": "margin-top:50px; padding:40px 20px; background: linear-gradient(135deg, #fff0f5, #ffffff); border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.08); max-width:700px; margin-left:auto; margin-right:auto;",
+        "title": "font-size:28px; font-weight:700; color:#1a2c47; margin-bottom:12px; text-align:center;",
+        "description": "font-size:16px; color:#4b5563; text-align:center; margin-bottom:24px;",
+        "input": "flex:1 1 250px; padding:12px 16px; border-radius:12px; border:1px solid #cbd5e1; font-size:16px; outline:none; transition: all 0.3s ease;",
+        "button": "padding:12px 24px; background:#1d4ed8; color:#fff; font-weight:600; font-size:16px; border:none; border-radius:12px; cursor:pointer; transition: background 0.3s ease, transform 0.2s ease;",
+        "privacy": "font-size:13px; color:#6b7280; text-align:center; margin-top:16px;"
+      }
+    }
+  ]
+}

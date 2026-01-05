@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Language Courses Services — English, French, German, Spanish, Chinese",
+    "lastUpdated": "2025-12-10",
+    "author": "Sabex Consultancy"
+  },
+
+  "hero": {
+    "kicker": "Language Courses",
+    "title": "Master a New Language. Unlock Global Opportunities.",
+    "lead": "End-to-end support for international language learners: course selection, application management, visa guidance, scholarships, and immersion programs across English, French, German, Spanish, and Chinese.",
+    "cta_primary": {"text":"Start Your Language Assessment","href":"#contact-assessment"},
+    "cta_secondary": {"text":"Download Guide (PDF)","href":"#"},
+    "image": "../../assets/images/services/study-australia.jpg",
+    "stat": {"value":"5 languages","text":"covering top global languages"},
+    "search": {
+      "placeholder": "Language or keyword (e.g., 'English', 'Business French')",
+      "levels": ["Any level","Beginner","Intermediate","Advanced","Professional"],
+      "regions": ["UK","France","Germany","Spain","China","Online"],
+      "button": "Search"
+    }
+  },
+
+  "why_choose": {
+    "title": "Why choose our Language Course Service",
+    "items": [
+      {"title":"Tailored course selection","desc":"We help you pick the right language, program, and level based on goals."},
+      {"title":"Visa & study support","desc":"Guidance on student visas, language immersion programs, and local registration."},
+      {"title":"Scholarships & funding advice","desc":"Access government and institution-specific language course scholarships."},
+      {"title":"Cultural immersion programs","desc":"Stay with host families, participate in exchange programs and local activities."}
+    ]
+  },
+
+  "languages": [
+    {
+      "id":"english",
+      "name":"English",
+      "kicker":"Learn English Globally",
+      "hero_note":"High-quality programs across native-speaking countries with recognized certifications.",
+      "image":"../../assets/images/services/languages.jpeg",
+      "overview":"English courses are offered worldwide with flexible durations, online and on-campus options, and globally recognized certifications like IELTS and TOEFL.",
+      "highlights":[
+        "IELTS & TOEFL preparation programs",
+        "Immersion and homestay options",
+        "Business and academic English tracks"
+      ],
+      "media": {
+        "video":"https://www.youtube.com/embed/DzQZ35kbV9M",
+        "resources":[
+          {"title":"British Council — Learn English","link":"https://learnenglish.britishcouncil.org/"},
+          {"title":"IELTS official website","link":"https://www.ielts.org/"},
+          {"title":"TOEFL official website","link":"https://www.ets.org/toefl"}
+        ]
+      },
+      "apply_steps":[
+        {"title":"Assess","desc":"Determine your current level and desired outcomes."},
+        {"title":"Select Program","desc":"Choose from online, in-person, intensive, or part-time courses."},
+        {"title":"Prepare Documents","desc":"Provide passport, photo, language assessment tests if required."},
+        {"title":"Enroll & Pay","desc":"Complete registration and pay course fees."},
+        {"title":"Visa (if needed)","desc":"Apply for student visa or short-term language course visa."},
+        {"title":"Attend Course","desc":"Start classes, participate in activities, and track progress."}
+      ],
+      "scholarships":[
+        {"title":"British Council Scholarships","text":"Financial aid for international English learners.","link":"https://www.britishcouncil.org/scholarships"},
+        {"title":"University language scholarships","text":"Check local universities for English course grants.","link":"#"}
+      ],
+      "faq":[
+        {"q":"Do I need English proficiency before joining?","a":"Most beginner courses do not require prior knowledge. Advanced programs may require prior assessment."},
+        {"q":"Can I combine English courses with work?","a":"Yes, many countries allow part-time work along with courses; check local visa rules."}
+      ],
+      "testimonial":{"name":"Emma","course":"Intensive English — London","text":"The immersive program accelerated my fluency and confidence."}
+    }
+  ],
+
+  "common": {
+    "eight_things": [
+      {"icon":"📘","text":"Start early to secure best courses and visas."},
+      {"icon":"🎓","text":"Certification exams increase global employability."},
+      {"icon":"🏡","text":"Consider homestays for cultural immersion."},
+      {"icon":"💼","text":"Language skills enhance career opportunities internationally."},
+      {"icon":"🧭","text":"Check official embassy and language institute websites for updates."},
+      {"icon":"⏳","text":"Part-time and online courses are available for working professionals."},
+      {"icon":"💡","text":"Scholarships are limited and require early application."},
+      {"icon":"🗣️","text":"Practice consistently; immersion accelerates fluency."}
+    ]
+  },
+  "contact_cta": {
+    "title":"Ready to start learning a new language?",
+    "text":"Book a free 20-minute assessment with our language experts. We’ll map the fastest route to fluency and certification.",
+    "button":{"text":"Book Assessment","href":"#contact-assessment"}
+  },
+
+  "assets_notes":"Images are placeholders — replace paths in 'image' fields with your real assets. Video links are YouTube embeds or official portals."
+}

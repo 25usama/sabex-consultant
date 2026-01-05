@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "title": "Accommodation Assistance | Sabex Consultant",
+    "author": "Sabex Consultant",
+    "updated": "2025-12-12"
+  },
+
+  "hero": {
+    "kicker": "Accommodation Assistance",
+    "title": "Find Comfortable & Affordable Accommodation Abroad",
+    "lead": "We help students secure safe, affordable, and university-approved accommodation in top international destinations. From hostels to private apartments, we ensure a smooth transition to your new life abroad.",
+    "image": "../../assets/images/services/accommodation.jpg",
+    "cta_primary": {
+      "text": "Get Accommodation Help",
+      "href": "#contact"
+    },
+    "cta_secondary": {
+      "text": "Explore Options",
+      "href": "#types"
+    }
+  },
+
+  "why": {
+    "title": "Why Accommodation Matters",
+    "points": [
+      "Choosing the right accommodation directly impacts your comfort, mental health, and study performance.",
+      "Living in a safe area ensures peace of mind for both students and families.",
+      "Proximity to campus and public transport reduces expenses and improves daily convenience.",
+      "Proper accommodation planning helps avoid last-minute high costs and scams."
+    ]
+  },
+
+  "types": {
+    "title": "Types of Accommodation We Arrange",
+    "items": [
+      {
+        "icon": "🏠",
+        "title": "On-Campus Residence",
+        "desc": "University-managed dormitories with all essential facilities. Safe, affordable, and perfect for first-year students."
+      },
+      {
+        "icon": "🛏️",
+        "title": "Private Student Halls",
+        "desc": "Modern student apartments with gym, study rooms, laundry, common areas, and high security."
+      },
+      {
+        "icon": "🏡",
+        "title": "Shared Apartments",
+        "desc": "Affordable rooms in shared flats offering privacy plus reduced living costs."
+      },
+      {
+        "icon": "👨‍👨‍👧",
+        "title": "Homestay Accommodation",
+        "desc": "Live with a local host family for a cultural and safe living experience with meals included."
+      }
+    ]
+  },
+
+  "process": {
+    "title": "Our Accommodation Assistance Process",
+    "steps": [
+      {
+        "icon": "📋",
+        "title": "Requirement Analysis",
+        "desc": "We understand your budget, lifestyle preferences, university location, and safety needs."
+      },
+      {
+        "icon": "🔍",
+        "title": "Accommodation Search",
+        "desc": "We shortlist options from trusted providers, universities, and verified rental partners."
+      },
+      {
+        "icon": "💬",
+        "title": "Consultation & Option Discussion",
+        "desc": "You receive detailed information including photos, pricing, distance, and facilities."
+      },
+      {
+        "icon": "📝",
+        "title": "Booking Assistance",
+        "desc": "We help you apply, negotiate, and secure your accommodation without hassle."
+      },
+      {
+        "icon": "📄",
+        "title": "Document Verification",
+        "desc": "We assist with contract review, tenancy agreements, and deposit clarifications."
+      },
+      {
+        "icon": "✈️",
+        "title": "Pre-Arrival Support",
+        "desc": "We provide arrival guides, transportation tips, and important local contacts before you travel."
+      }
+    ]
+  },
+
+  "country_highlights": {
+    "title": "Popular Country Accommodation Standards",
+    "countries": [
+      {
+        "name": "United Kingdom (UK)",
+        "points": [
+          "University halls are highly recommended for first-year students.",
+          "Private halls like Vita Student, iQ, and Student Roost are popular.",
+          "Average monthly cost: £350 – £850 depending on city."
+        ]
+      },
+      {
+        "name": "Canada",
+        "points": [
+          "Most universities offer excellent dormitory facilities.",
+          "Private rentals usually require first & last month rent upfront.",
+          "Average monthly cost: CAD 450 – CAD 1200."
+        ]
+      },
+      {
+        "name": "Australia",
+        "points": [
+          "Purpose-built student accommodations (PBSAs) are very common.",
+          "Homestays are popular among international students.",
+          "Average monthly cost: AUD 350 – AUD 1000."
+        ]
+      },
+      {
+        "name": "USA",
+        "points": [
+          "On-campus housing preferred for security and convenience.",
+          "Off-campus housing varies widely by state.",
+          "Average monthly cost: $400 – $1200."
+        ]
+      }
+    ]
+  },
+
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "When should I book accommodation?",
+        "a": "Book 2–3 months before your travel date to secure the best options and avoid high pricing."
+      },
+      {
+        "q": "Is it safe to book accommodation from Pakistan?",
+        "a": "Yes, we work only with verified partners and university-approved residences to avoid scams."
+      },
+      {
+        "q": "Do I need a deposit to book accommodation?",
+        "a": "Most countries require a security deposit or advance rent at the time of booking."
+      },
+      {
+        "q": "Can I change accommodation after arrival?",
+        "a": "Yes, you can, but it depends on contract terms and local availability."
+      }
+    ]
+  },
+
+  "cta": {
+    "title": "Let Us Help You Find the Perfect Accommodation",
+    "text": "Our team ensures you get safe, affordable, and comfortable housing near your university.",
+    "button": {
+      "text": "Request Assistance",
+      "href": "#contact"
+    }
+  }
+}

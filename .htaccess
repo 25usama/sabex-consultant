@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteBase /idealogyfr/
+
+# Redirect /fr and /en URLs to index.php with a query string
+RewriteRule ^(fr|en)/?$ index.php?lang=$1 [L,QSA]

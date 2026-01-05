@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "title": "Documents & Visa Filing | Sabex Consultant",
+    "author": "Sabex Consultant",
+    "updated": "2025-12-12"
+  },
+  "hero": {
+    "kicker": "Documents & Visa Filing",
+    "title": "Professional Visa Filing & Documentation Support",
+    "lead": "Accurate documentation and proper visa filing determine 80% of your study abroad success. We prepare, review, and submit your case with precision to maximize visa approval chances.",
+"image": "../../assets/images/services/study-usa.jpg",
+    "cta_primary": {
+      "text": "Get Complete Guidance",
+      "href": "#contact"
+    },
+    "cta_secondary": {
+      "text": "Download Checklist",
+      "href": "#checklist"
+    }
+  },
+  "process": {
+    "title": "Our Visa Filing Process",
+    "steps": [
+      {
+        "icon": "📄",
+        "title": "Document Assessment",
+        "desc": "We evaluate your academic, financial, and identity documents to ensure everything meets immigration and university standards."
+      },
+      {
+        "icon": "📝",
+        "title": "Document Preparation",
+        "desc": "Professional formatting of SoP, CV, motivation letter, and financial proofs as per embassy requirements."
+      },
+      {
+        "icon": "🔍",
+        "title": "Accuracy Verification",
+        "desc": "Every document is verified for correctness, completeness, and compliance before submission."
+      },
+      {
+        "icon": "💼",
+        "title": "Visa Application Submission",
+        "desc": "We complete your visa application, attach correct documents, and submit according to embassy guidelines."
+      },
+      {
+        "icon": "📅",
+        "title": "Appointment Booking",
+        "desc": "We book your embassy appointment (VFS/Gerry’s) and guide you on biometric procedures."
+      },
+      {
+        "icon": "🎤",
+        "title": "Interview Preparation",
+        "desc": "We conduct mock interviews, provide questions/answers, and prepare you to confidently face the visa officer."
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Documents Required for Visa Filing",
+    "categories": [
+      {
+        "title": "Academic Documents",
+        "items": [
+          "Matric/O-Level Certificate & Transcript",
+          "Intermediate/A-Level Certificate & Transcript",
+          "Bachelor/Master Degree & Transcript (If applicable)",
+          "Language Test: IELTS, PTE, TOEFL (If required)"
+      ]
+      },
+      {
+        "title": "Financial Documents",
+        "items": [
+          "Bank Statement (Last 6 months)",
+          "Bank Certificate",
+          "Sponsor Affidavit",
+          "Income Proofs & Tax Returns",
+          "Funds Proof: Education Loan (If applicable)"
+        ]
+      },
+      {
+        "title": "Identity Documents",
+        "items": [
+          "Passport (Valid for at least 18 months)",
+          "Passport Photos (Embassy format)",
+          "Family Registration Certificate (FRC)"
+        ]
+      },
+      {
+        "title": "Supporting Documents",
+        "items": [
+          "Statement of Purpose (SoP)",
+          "Motivation Letter",
+          "CV/Resume",
+          "Police Clearance Certificate (PCC)",
+          "Medical Certificate (For Australia, UK, Europe)"
+        ]
+      }
+    ]
+  },
+  "country_specific": {
+    "title": "Country-Specific Visa Requirements",
+    "countries": [
+      {
+        "name": "UK Student Visa",
+        "points": [
+          "CAS letter",
+          "TB Test Report (If required)",
+          "Bank statement showing funds for 28 days",
+          "Immigration Health Surcharge (IHS) payment"
+        ]
+      },
+      {
+        "name": "USA Student Visa (F1)",
+        "points": [
+          "SEVIS Fee Receipt",
+          "I-20 Form",
+          "Visa Interview Documents",
+          "Financial Proofs for 1 year"
+        ]
+      },
+      {
+        "name": "Australia Student Visa (Subclass 500)",
+        "points": [
+          "GTE Statement",
+          "Health Examination",
+          "Overseas Student Health Cover (OSHC)"
+        ]
+      },
+      {
+        "name": "Canada Study Permit",
+        "points": [
+          "LOA from DLI College/University",
+          "SOP for Visa",
+          "GIC (10,000 CAD)",
+          "Biometrics Appointment"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "What is the most important part of visa filing?",
+        "a": "Financial documents, SoP, and accurate online application are the key determining factors."
+      },
+      {
+        "q": "Do incomplete documents cause rejection?",
+        "a": "Yes, even a single missing document can delay or result in visa refusal."
+      },
+      {
+        "q": "How long does visa filing take?",
+        "a": "Typically 1–3 weeks depending on country and document preparation."
+      },
+      {
+        "q": "Do you help with interview preparation?",
+        "a": "Yes, we provide complete mock interview training for USA, UK, Canada, and Australia visas."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Need Professional Visa Filing Support?",
+    "text": "Our expert team prepares your file using official guidelines and proven visa strategies.",
+    "button": {
+      "text": "Request Consultation",
+      "href": "#contact"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "portfolio": {
+    "mainText": {
+      "span": "Empowering Global Journeys with SABEX",
+      "heading": "Our Services"
+    },
+"introduction": [
+  "At SABEX Global Consultancy, we simplify your pathway to international education, work, and travel. Our mission is to provide comprehensive, transparent, and personalized solutions that help individuals achieve their global ambitions.",
+  "We don’t just process applications — we build futures. With over a decade of expertise, our team offers guidance that goes beyond paperwork, helping students and professionals make informed decisions about their careers abroad.",
+  "Whether you’re aiming for world-class universities, exploring new countries, or planning a better future, SABEX provides end-to-end support — from your very first consultation to your successful arrival overseas.",
+  "Our goal is to ensure that every SABEX client receives confidence, clarity, and continuous assistance throughout their international journey — making global mobility simple, secure, and successful."
+],
+    "portfolioItems": [
+      {
+        "image": "assets/images/services/study-abroad.jpg",
+        "title": "Study Abroad",
+        "description": "Secure your admission in top universities across the UK, Canada, Australia, Germany, and other leading destinations. We assist with program selection, application filing, and scholarship guidance.",
+        "link": "./pages/services/study-abroad.php"
+      },
+      {
+        "image": "assets/images/services/languages.jpeg",
+        "title": "Language Courses<br>& Preparation",
+        "description": "Enhance your global readiness with our professional English, IELTS, and language training programs designed to strengthen communication skills for study or work abroad.",
+        "link": "./pages/services/language-courses.php"
+      },
+      {
+        "image": "assets/images/services/documents.jpg",
+        "title": "Documents &<br>Visa Filing",
+        "description": "We manage your complete documentation process — including visa file preparation, attestation, embassy submissions, and interview guidance — with 100% accuracy and compliance.",
+        "link": "./pages/services/Docs-and-visa-filing.php"
+      },
+      {
+        "image": "assets/images/services/accommodation.jpg",
+        "title": "Accommodation<br>Assistance",
+        "description": "Find safe, comfortable, and affordable accommodation options abroad. Our team helps arrange university housing, student residences, or private rentals suited to your needs.",
+        "link": "./pages/services/accomodation-assistance.php"
+      }
+    ]
+  }
+}

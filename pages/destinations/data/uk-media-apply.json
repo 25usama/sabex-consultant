@@ -1,0 +1,45 @@
+{
+  "media": {
+    "title": "Student stories & official guides",
+    "subtitle": "Short, reliable videos from official channels and universities — great for timelines, living costs, and practical tips.",
+    "video": "https://www.youtube.com/embed/4QuAiDghBzw?start=8",
+    "resources": [
+      {"title": "Student visa — official guidance (gov.uk)", "link": "https://www.gov.uk/student-visa"},
+      {"title": "Graduate Route — official guidance (gov.uk)", "link": "https://www.gov.uk/graduate-visa"},
+      {"title": "British Council — Study UK", "link": "https://study-uk.britishcouncil.org/"},
+      {"title": "Chevening Scholarships", "link": "https://www.chevening.org/"},
+      {"title": "UCAS — undergraduate applications", "link": "https://www.ucas.com/"}
+    ],
+    "checklist": [
+      {"text": "Review entry requirements & English proficiency tests", "links": [
+        {"title": "IELTS", "link": "https://www.ielts.org"},
+        {"title": "TOEFL", "link": "https://www.ets.org/toefl"},
+        {"title": "PTE", "link": "https://www.pearsonpte.com"}
+      ]},
+      {"text": "Prepare your academic transcripts, reference letters, CV and personal statement", "links": [
+        {"title": "Guidelines", "link": "https://www.ucas.com/personal-statement"}
+      ]},
+      {"text": "Submit your application through UCAS (Undergraduate) or the university’s official portal (Masters/PhD)", "links": [
+        {"title": "UCAS", "link": "https://www.ucas.com"}
+      ]},
+      {"text": "Accept your offer, pay the deposit and request your CAS letter for the student visa", "links": [
+        {"title": "CAS letter", "link": "https://www.gov.uk/student-visa"}
+      ]},
+      {"text": "Arrange finances, plan your budget and book accommodation early", "links": [
+        {"title": "UKCISA advice", "link": "https://www.ukcisa.org.uk"}
+      ]}
+    ]
+  },
+  "apply": {
+    "title": "How to apply — practical timeline",
+    "subtitle": "A compact action plan from shortlisting to arrival.",
+    "steps": [
+      {"title": "Shortlist", "desc": "Research modules, entry requirements, industry links and scholarships. Save contact details of admissions teams."},
+      {"title": "Prepare", "desc": "Transcripts, CV, references, personal statement/research proposal and English test results."},
+      {"title": "Apply", "desc": "Use UCAS for undergraduate courses; apply directly to university portals for postgraduate study. Track deadlines carefully."},
+      {"title": "Offer & Deposit", "desc": "Confirm offer authenticity on university pages, then pay deposit and confirm enrolment steps."},
+      {"title": "Visa", "desc": "Get your CAS, apply for a Student visa on gov.uk and pay the immigration health surcharge if required."},
+      {"title": "Arrive", "desc": "Attend induction, register, set up bank account and get connected to career services."}
+    ]
+  }
+}

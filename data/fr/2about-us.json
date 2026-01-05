@@ -1,0 +1,29 @@
+{
+  "mainText": {
+    "subtitle": "Your Gateway to Global Education",
+    "title": "About Us"
+  },
+  "aboutContent": {
+    "bigHeading": "SABEX",
+    "description": [
+      "SABEX Consultants is a trusted study abroad and education consultancy dedicated to empowering students to achieve their dreams of global education. With over a decade of excellence, we specialize in providing transparent, personalized, and end-to-end guidance — from university selection to visa success.",
+      "Our experienced counselors and education experts have helped thousands of students gain admission to top universities across the UK, USA, Canada, Australia, Germany, and other leading destinations. At SABEX, we believe every student deserves the right direction, and we make the journey to study abroad smooth, reliable, and stress-free."
+    ],
+    "history": {
+      "title": "Our Journey",
+      "text": "Founded with a mission to make international education accessible to everyone, SABEX has evolved into one of Pakistan’s most trusted student consultancy firms. Over the years, we’ve guided hundreds satisfied clients and built partnerships with many global institutions — all while maintaining our values of trust, transparency, and excellence."
+    },
+    "work": {
+      "title": "Our Mission",
+      "text": "To guide and support students in achieving their academic and professional goals through transparent counseling, accurate information, and reliable study abroad solutions that open doors to global opportunities."
+    },
+    "development": {
+      "title": "Our Vision",
+      "text": "To become a leading global education consultancy recognized for integrity, excellence, and student success — helping learners build brighter futures through international education and cultural exchange."
+    },
+    "Sabex": {
+      "title": "Our Expertise",
+      "text": "From study abroad guidance and language training to accommodation assistance and visa counseling, SABEX offers complete education solutions under one roof. Our expert team provides one-on-one support, ensuring that every student receives personalized care and a clear roadmap to success."
+    }
+  }
+}

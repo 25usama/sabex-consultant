@@ -1,0 +1,50 @@
+{
+  "mainText": {
+    "subtitle": "SABEX Global Consultancy — Your Trusted Partner for Study, Visit & Immigration Solutions",
+    "title": "Our Destinations"
+  },
+  "products": [
+  {
+    "image": "assets/images/services/study-uk.jpeg",
+    "alt": "Study in UK",
+    "heading": "Study in UK",
+    "description": "Unlock global opportunities with leading UK universities. We guide you through course selection, university applications, scholarships, and visa formalities.",
+    "link": "./pages/destinations/study-in-uk.php"
+  },
+  {
+    "image": "assets/images/services/study-usa.jpg",
+    "alt": "Study in USA",
+    "heading": "Study in USA",
+    "description": "Explore top universities in the USA with full guidance on admissions, scholarships, and visa procedures.",
+    "link": "./pages/destinations/study-in-usa.php"
+  },
+  {
+    "image": "assets/images/services/study-australia.jpg",
+    "alt": "Study in Australia",
+    "heading": "Study in Australia",
+    "description": "Get full support for studying in Australia including course selection, university applications, and student visas.",
+    "link": "./pages/destinations/study-in-australia.php"
+  },
+  {
+    "image": "assets/images/services/study-newzealand.jpeg",
+    "alt": "Study in New Zealand",
+    "heading": "Study in New Zealand",
+    "description": "Get assistance with studying in New Zealand including university applications, admissions, and visas.",
+    "link": "./pages/destinations/study-in-newzealand.php"
+  },
+  {
+    "image": "assets/images/services/study-russia.jpeg",
+    "alt": "Study in Canada",
+    "heading": "Study in Canada",
+    "description": "Apply to top Canadian universities with full support for admissions, scholarships, and visa guidance.",
+    "link": "./pages/destinations/study-in-canada.php"
+  },
+  {
+    "image": "assets/images/services/study-germany.jpg",
+    "alt": "Study in Europe",
+    "heading": "Study in Europe",
+    "description": "Access Top European universities with guidance for admissions, visas, and scholarships.",
+    "link": "./pages/destinations/study-in-europe.php"
+  }
+  ]
+}
